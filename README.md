@@ -1,26 +1,171 @@
 
-<h1 align="center">Hi 👋, I'm Susan Subedi </h1>
-<h3 align="center">A passionate full stack developer.</h3>
-<img align="right" alt="Coding" width="400" src="https://miro.medium.com/v2/resize:fit:828/1*IRGHmiGsa16stedQvIaZfw.gif">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=susansubediii&label=Profile%20views&color=0e75b6&style=flat" alt="susansubediii" /> </p>
+\<div align="center">
 
-- 💬 Ask me about **Laravel,HTML,CSS**
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=180&section=header&text=SUSAN%20SUBEDI&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=Marketing%20%7C%20Technology%20%7C%20Creative%20Thinking&descSize=15&descAlignY=65&descColor=58A6FF](https://capsule-render.vercel.app/api?type=rect\&color=0D1117\&height=180\&section=header\&text=SUSAN%20SUBEDI\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=42\&desc=Marketing%20%7C%20Technology%20%7C%20Creative%20Thinking\&descSize=15\&descAlignY=65\&descColor=58A6FF)" width="100%" />
 
-- 📫 How to reach me **susansubedi124@gmail.com**
+\<br/>
 
--  ⚡ Fun fact **I am not funny**
+**[Story](#my-story) · [What I Do](#what-i-do) · [Selected Work](#selected-work) · [Ideas](#what-im-exploring) · [Connect](#lets-connect)**
+
+\<br/>
+
+\
 
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/thesusansubedi/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="susan-subediii" height="30" width="40" /></a>
-</p>
+\</div>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=susansubediii&show_icons=true&locale=en&layout=compact" alt="susansubediii" /></p>
+## My Story
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=susansubediii&show_icons=true&locale=en" alt="susansubediii" /></p>
+I'm **Susan Subedi**, an AI-powered digital marketer with an interest in technology, web development, and creative problem-solving.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=susansubediii&" alt="susansubediii" /></p>
+I enjoy exploring the intersection of marketing and technology — understanding how digital experiences are built, how people interact with them, and how intelligent tools can make the process better.
+
+My journey brings together two worlds:
+
+- **Creative thinking:** Digital marketing, branding, communication, and online growth.
+- **Technical thinking:** Web technologies, frontend development, and building digital experiences.
+
+I believe the best digital solutions happen when creativity meets technology.
+
+Based in **Lalitpur, Nepal**.
+
+---
+
+## What I Do
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+### Digital Marketing
+
+- Digital marketing strategy
+- Search engine optimization
+- Social media marketing
+- AI-assisted marketing
+- Content and brand communication
+
+\</td>
+\<td width="50%" valign="top">
+
+### Technology & Development
+
+- Frontend development
+- HTML & CSS
+- JavaScript
+- PHP & Laravel
+- MySQL & Bootstrap
+- Creative web experiences
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## Selected Work
+
+A collection of projects, experiments, and things I've built while exploring web technologies.
+
+\<table> \<tr> \<td width="50%" valign="top">
+
+### [Portfolio Development](https://github.com/thesusansubedi/portfolio_devlopment)
+
+A personal portfolio development project focused on presenting work and digital identity.
+
+\</td> \<td width="50%" valign="top">
+
+### [Rock Paper Scissors](https://github.com/thesusansubedi/RocKpaperSissors_JavaScript_HTML)
+
+A JavaScript-based interactive game exploring basic programming logic.
+
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
+
+### [JavaScript Spinner](https://github.com/thesusansubedi/Spinner_js_html)
+
+A small interactive frontend experiment using web technologies.
+
+\</td>
+\<td width="50%" valign="top">
+
+### [New Admin Panel](https://github.com/thesusansubedi/New-Admin-Panel)
+
+An admin-panel interface project exploring frontend layouts.
+
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top" colspan="2">
+
+### [Hover Effects](https://github.com/thesusansubedi/hover_Effect)
+
+A collection of CSS hover-effect experiments and interactive styling.
+
+\</td> \</tr> \</table>
+
+[Explore all my repositories →](https://github.com/thesusansubedi?tab=repositories)
+
+---
+
+## What I'm Exploring
+
+A few areas that continue to inspire my curiosity:
+
+| Area                | What interests me                                     |
+| ------------------- | ----------------------------------------------------- |
+| AI & Marketing      | How AI can improve digital marketing workflows.       |
+| Digital Experiences | How websites can become more engaging and useful.     |
+| Creative Technology | How design and code work together.                    |
+| Web Development     | Building better and more practical digital solutions. |
+| Digital Growth      | How brands build meaningful online connections.       |
+
+These are evolving interests, and I'm always open to learning something new.
+
+---
+
+## My Technology Toolkit
+
+\<div align="center">
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,bootstrap,figma,photoshop&theme=dark](https://skillicons.dev/icons?i=html,css,js,php,laravel,mysql,bootstrap,figma,photoshop\&theme=dark)" />
+
+\</div>
+
+---
+
+## GitHub Activity
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api?username=thesusansubedi&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=thesusansubedi\&show_icons=true\&theme=github_dark\&hide_border=true)" width="49%" />
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=thesusansubedi&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=thesusansubedi\&layout=compact\&theme=github_dark\&hide_border=true)" width="41%" />
+
+\<br/>\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=thesusansubedi&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=thesusansubedi\&theme=github-dark-blue\&hide_border=true)" width="70%" />
+
+\</div>
+
+---
+
+## Let's Connect
+
+I enjoy connecting with people who are passionate about digital innovation, marketing, design, and technology.
+
+\<div align="center">
+
+
+
+
+
+\
+
+
+\<br/>
+
+**Think creatively. Build meaningfully. Grow digitally.**
+
+*Thanks for visiting my corner of GitHub.*
+
+\</div>
